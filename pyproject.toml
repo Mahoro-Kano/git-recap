@@ -1,0 +1,40 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "git-recap"
+version = "0.1.0"
+description = "Turn Git commit history into changelogs, release notes, standups and weekly reports. Zero dependencies."
+readme = "README.md"
+license = { text = "MIT" }
+requires-python = ">=3.9"
+authors = [{ name = "git-recap contributors" }]
+keywords = ["git", "changelog", "release-notes", "standup", "conventional-commits", "cli"]
+classifiers = [
+  "Development Status :: 4 - Beta",
+  "Environment :: Console",
+  "Intended Audience :: Developers",
+  "License :: OSI Approved :: MIT License",
+  "Operating System :: OS Independent",
+  "Programming Language :: Python :: 3",
+  "Programming Language :: Python :: 3.9",
+  "Programming Language :: Python :: 3.10",
+  "Programming Language :: Python :: 3.11",
+  "Programming Language :: Python :: 3.12",
+  "Programming Language :: Python :: 3.13",
+  "Topic :: Software Development :: Version Control :: Git",
+  "Topic :: Utilities",
+]
+dependencies = []
+
+[project.urls]
+Homepage = "https://github.com/OWNER/git-recap"
+Issues = "https://github.com/OWNER/git-recap/issues"
+Changelog = "https://github.com/OWNER/git-recap/blob/main/CHANGELOG.md"
+
+[project.scripts]
+git-recap = "git_recap.cli:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]
