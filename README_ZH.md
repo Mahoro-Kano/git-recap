@@ -1,6 +1,6 @@
 # git-recap
 
-[![CI](https://github.com/OWNER/git-recap/actions/workflows/ci.yml/badge.svg)](https://github.com/OWNER/git-recap/actions/workflows/ci.yml)
+[![CI](https://github.com/Mahoro-Kano/git-recap/actions/workflows/ci.yml/badge.svg)](https://github.com/Mahoro-Kano/git-recap/actions/workflows/ci.yml)
 ![Python](https://img.shields.io/badge/python-3.9%2B-blue)
 ![Dependencies](https://img.shields.io/badge/dependencies-0-brightgreen)
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE)
@@ -40,7 +40,7 @@ $ git-recap changelog --from-last-tag
 
 ```bash
 # 从源码安装
-git clone https://github.com/OWNER/git-recap.git
+git clone https://github.com/Mahoro-Kano/git-recap.git
 cd git-recap
 pip install .
 
@@ -48,7 +48,7 @@ pip install .
 PYTHONPATH=src python -m git_recap --help
 
 # 或者用 pipx 直接从 GitHub 安装
-pipx install git+https://github.com/OWNER/git-recap.git
+pipx install git+https://github.com/Mahoro-Kano/git-recap.git
 ```
 
 ## 快速开始
@@ -163,7 +163,7 @@ jobs:
         with:
           python-version: "3.12"
       - name: Install git-recap
-        run: pip install git+https://github.com/OWNER/git-recap.git
+        run: pip install git+https://github.com/Mahoro-Kano/git-recap.git
       - name: Generate release notes
         run: |
           git-recap changelog --from-last-tag --no-merges \
@@ -183,7 +183,7 @@ jobs:
 ## 开发
 
 ```bash
-git clone https://github.com/OWNER/git-recap.git
+git clone https://github.com/Mahoro-Kano/git-recap.git
 cd git-recap
 PYTHONPATH=src python -m unittest discover -s tests -v
 ```

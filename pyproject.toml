@@ -29,9 +29,9 @@ classifiers = [
 dependencies = []
 
 [project.urls]
-Homepage = "https://github.com/OWNER/git-recap"
-Issues = "https://github.com/OWNER/git-recap/issues"
-Changelog = "https://github.com/OWNER/git-recap/blob/main/CHANGELOG.md"
+Homepage = "https://github.com/Mahoro-Kano/git-recap"
+Issues = "https://github.com/Mahoro-Kano/git-recap/issues"
+Changelog = "https://github.com/Mahoro-Kano/git-recap/blob/main/CHANGELOG.md"
 
 [project.scripts]
 git-recap = "git_recap.cli:main"

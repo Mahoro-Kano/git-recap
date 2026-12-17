@@ -5,7 +5,7 @@ Thanks for your interest in improving git-recap! Contributions of all kinds are 
 ## Getting started
 
 ```bash
-git clone https://github.com/OWNER/git-recap.git
+git clone https://github.com/Mahoro-Kano/git-recap.git
 cd git-recap
 python -m venv .venv
 . .venv/bin/activate        # Windows: .venv\Scripts\activate

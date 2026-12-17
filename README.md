@@ -1,6 +1,6 @@
 # git-recap
 
-[![CI](https://github.com/OWNER/git-recap/actions/workflows/ci.yml/badge.svg)](https://github.com/OWNER/git-recap/actions/workflows/ci.yml)
+[![CI](https://github.com/Mahoro-Kano/git-recap/actions/workflows/ci.yml/badge.svg)](https://github.com/Mahoro-Kano/git-recap/actions/workflows/ci.yml)
 ![Python](https://img.shields.io/badge/python-3.9%2B-blue)
 ![Dependencies](https://img.shields.io/badge/dependencies-0-brightgreen)
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE)
@@ -40,7 +40,7 @@ Requires Python 3.9+ and Git.
 
 ```bash
 # From a clone
-git clone https://github.com/OWNER/git-recap.git
+git clone https://github.com/Mahoro-Kano/git-recap.git
 cd git-recap
 pip install .
 
@@ -48,7 +48,7 @@ pip install .
 PYTHONPATH=src python -m git_recap --help
 
 # Or with pipx straight from GitHub
-pipx install git+https://github.com/OWNER/git-recap.git
+pipx install git+https://github.com/Mahoro-Kano/git-recap.git
 ```
 
 ## Quick start
@@ -176,7 +176,7 @@ jobs:
         with:
           python-version: "3.12"
       - name: Install git-recap
-        run: pip install git+https://github.com/OWNER/git-recap.git
+        run: pip install git+https://github.com/Mahoro-Kano/git-recap.git
       - name: Generate release notes
         run: |
           git-recap changelog --from-last-tag --no-merges \
@@ -196,7 +196,7 @@ jobs:
 ## Development
 
 ```bash
-git clone https://github.com/OWNER/git-recap.git
+git clone https://github.com/Mahoro-Kano/git-recap.git
 cd git-recap
 PYTHONPATH=src python -m unittest discover -s tests -v
 ```
